@@ -12,4 +12,6 @@ A series of examples using tensorflow google api. The aim is to cover the follow
 8.  Text Algorithms
 9.  GPU
 10. Execute in AWS
-11. Serve for taking models to production
+11. NeuralNetworks
+12. Deep Learning
+13. Serve for taking models to production
