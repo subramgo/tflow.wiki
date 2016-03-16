@@ -29,7 +29,7 @@ Part 4 - Applications
     2. Image Processing
 
 Part 5 - Scale up
+
     1. Using GPU - NVIDA
     2. Tensorflow in AWS    
 
-13. Serve for taking models to production*
